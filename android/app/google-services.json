@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292737642370",
+    "project_id": "smartpark-5ffc6",
+    "storage_bucket": "smartpark-5ffc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292737642370:android:e25447057cd40ab439699b",
+        "android_client_info": {
+          "package_name": "com.example.smartpark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0vjJOob-EpduQA9k1S6wf2Kj0viKguyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
